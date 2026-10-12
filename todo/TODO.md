@@ -4,14 +4,11 @@
 
 get rid of todo directory altogether
 
-## dev apps
+## metadata
 
 do a pass with 
 streamlit run dev_apps/tree_label_review_app.py
 
-## map
-
-I think we lost the semantic similarity and tree similarity filters for selected node filters. That was a powerful tool that had good tunings. Restore it.
 
 ## Taxonomy
 
@@ -30,6 +27,10 @@ python knowledge_base/scripts/list_branching_factor_violations.py --max-depth 4 
 ```sh
 python knowledge_base/scripts/list_branching_factor_violations.py --max-depth 3 --max-results 3
 ```
+
+## map
+
+I think we lost the semantic similarity and tree similarity filters for selected node filters. That was a powerful tool that had good tunings. Restore it.
 
 ## Site
 
