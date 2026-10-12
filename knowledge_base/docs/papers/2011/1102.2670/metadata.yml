@@ -1,6 +1,6 @@
 title: >
   Online Least Squares Estimation with Self-Normalized Processes: An Application to Bandit Problems
-algorithm: Self-Normalized Least Squares Confidence Sets
+algorithm: 'Online Least Squares Estimation with Self-Normalized Processes: An Application to Bandit Problems'
 authors:
   - Yasin Abbasi-Yadkori
   - David Pal

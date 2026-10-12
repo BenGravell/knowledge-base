@@ -1,6 +1,6 @@
 title: >
   Méthode Générale Pour La Résolution Des Systèmes D'Équations Simultanées
-algorithm: Gradient descent
+algorithm: Gradient Descent (Cauchy)
 authors:
   - Augustin-Louis Cauchy
 year: 1847

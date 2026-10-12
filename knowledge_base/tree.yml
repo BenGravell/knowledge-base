@@ -137,9 +137,9 @@
               - 'The CMA Evolution Strategy: A Tutorial': docs/papers/2016/1604.00772/metadata.yml
               - NEAT: docs/papers/2002/2002.stanley.evolving_neural_networks_through/metadata.yml
               - HyperNEAT: docs/papers/2009/2009.stanley.a_hypercube_based_encoding/metadata.yml
-              - "The Evolutionary Origin of Complex Features": docs/papers/2003/2003.lenski.the_evolutionary_origin_of/metadata.yml
+              - The Evolutionary Origin of Complex Features: docs/papers/2003/2003.lenski.the_evolutionary_origin_of/metadata.yml
               - Unshackling Evolution: docs/papers/2014/2014.cheney.unshackling_evolution/metadata.yml
-              - "Abandoning Objectives: Evolution through the Search for Novelty Alone": docs/papers/2011/2011.lehman.abandoning_objectives_evolution_through/metadata.yml
+              - Novelty Search: docs/papers/2011/2011.lehman.abandoning_objectives_evolution_through/metadata.yml
               - "Robots That Can Adapt like Animals": docs/papers/2014/1407.3501/metadata.yml
               - "Regularized Evolution for Image Classifier Architecture Search": docs/papers/2018/1802.01548/metadata.yml
               - "Illuminating Search Spaces by Mapping Elites": docs/papers/2015/1504.04909/metadata.yml
@@ -151,18 +151,18 @@
               - Go-Explore: docs/papers/2020/2004.12919/metadata.yml
               - VIME: docs/papers/2016/1605.09674/metadata.yml
               - Is Curiosity All You Need? On the Utility of Emergent Behaviours from Curious Exploration: docs/papers/2021/2109.08603/metadata.yml
-              - "Embodied Intelligence via Learning and Evolution": docs/papers/2021/2102.02202/metadata.yml
+              - DERL: docs/papers/2021/2102.02202/metadata.yml
               - Reinforcement Learning Agents Acquire Flocking and Symbiotic Behaviour in Simulated Ecosystems: docs/papers/2019/2019.sunehag.reinforcement_learning_agents_acquire/metadata.yml
             - "Second Order Methods for Bandit Optimization and Control": docs/papers/2024/2024.suggala.second_order_methods_for/metadata.yml
             - "Gaussian Process Optimization in the Bandit Setting: No Regret and Experimental Design": docs/papers/2009/0912.3995/metadata.yml
-            - "Online Least Squares Estimation with Self-Normalized Processes: An Application to Bandit Problems": docs/papers/2011/1102.2670/metadata.yml
+            - 'Online Least Squares Estimation with Self-Normalized Processes: An Application to Bandit Problems': docs/papers/2011/1102.2670/metadata.yml
             - Bootstrapping Upper Confidence Bound: docs/papers/2019/1906.05247/metadata.yml
             - Improved Algorithms for Linear Stochastic Bandits: docs/papers/2011/2011.abbasi_yadkori.improved_algorithms_for_linear/metadata.yml
             - "Small errors in random zeroth-order optimization are imaginary": docs/papers/2021/2103.05478/metadata.yml
             - "Stochastic Zeroth-Order Optimization under Strongly Convexity and Lipschitz Hessian: Minimax Sample Complexity": docs/papers/2024/2406.19617/metadata.yml
             - "Zeroth-Order Optimization Finds Flat Minima": docs/papers/2025/2506.05454/metadata.yml
             - How to Escape Sharp Minima with Random Perturbations: docs/papers/2023/2305.15659/metadata.yml
-            - "Zeroth-Order Randomized Subspace Newton Methods": docs/papers/2022/2202.04612/metadata.yml
+            - ZO-RSN: docs/papers/2022/2202.04612/metadata.yml
             - "High-Probability Guarantees for Random Zeroth-Order (Stochastic) Gradient Descent": docs/papers/2026/2604.23613/metadata.yml
           - First-Order Methods:
             - Gradient descent:
@@ -172,7 +172,7 @@
               - An overview of gradient descent optimization algorithms: docs/papers/2016/1609.04747/metadata.yml
               - Convergence:
                 - Polyak-Łojasiewicz:
-                  - Polyak-Łojasiewicz inequality: docs/papers/1963/1963.polyak.gradient_methods_for_the/metadata.yml
+                  - Polyak-Lojasiewicz Inequality: docs/papers/1963/1963.polyak.gradient_methods_for_the/metadata.yml
                   - Linear Convergence of Gradient and Proximal-Gradient Methods Under the Polyak-Łojasiewicz Condition: docs/papers/2016/2016.karimi.linear_convergence_of_gradient/metadata.yml
                 - Gradient Descent Converges to Minimizers: docs/papers/2016/1602.04915/metadata.yml
                 - "Beyond Convexity - Contraction and Global Convergence of Gradient Descent": docs/papers/2018/1806.06655/metadata.yml
@@ -187,8 +187,8 @@
               - Direct Runge-Kutta Discretization Achieves Acceleration: docs/papers/2018/1805.00521/metadata.yml
               - Understanding the Acceleration Phenomenon via High-Resolution Differential Equations: docs/papers/2018/1810.08907/metadata.yml
               - Dissipativity Theory for Nesterov's Accelerated Method: docs/papers/2017/1706.04381/metadata.yml
-              - "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule": docs/papers/2023/2309.07879/metadata.yml
-              - "Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization": docs/papers/2023/2309.16530/metadata.yml
+              - 'Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule': docs/papers/2023/2309.07879/metadata.yml
+              - 'Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization': docs/papers/2023/2309.16530/metadata.yml
               - Robust Momentum Method: docs/papers/2017/1710.04753/metadata.yml
               - Triple Momentum Method: docs/papers/2018/2018.van_scoy.the_fastest_known_globally/metadata.yml
               - An Optimal First Order Method Based on Optimal Quadratic Averaging: docs/papers/2016/1604.06543/metadata.yml
@@ -197,8 +197,8 @@
               - On Symplectic Optimization: docs/papers/2018/1802.03653/metadata.yml
               - Conformal Symplectic and Relativistic Optimization: docs/papers/2019/1903.04100/metadata.yml
             - Line Search:
-              - Armijo Rule: docs/papers/1966/1966.armijo.minimization_of_functions_having/metadata.yml
-              - "Convergence Conditions for Ascent Methods": docs/papers/1969/1969.wolfe.convergence_conditions_for_ascent/metadata.yml
+              - Armijo line search: docs/papers/1966/1966.armijo.minimization_of_functions_having/metadata.yml
+              - Wolfe Conditions: docs/papers/1969/1969.wolfe.convergence_conditions_for_ascent/metadata.yml
               - "Convergence Conditions for Ascent Methods. II: Some Corrections": docs/papers/1971/1971.wolfe.convergence_conditions_for_ascent/metadata.yml
             - Adaptive Gradient Methods:
               - "AdaGrad": docs/papers/2011/2011.duchi.adaptive_subgradient_methods_for/metadata.yml
@@ -218,7 +218,7 @@
               - LDAM: docs/papers/2019/1906.07413/metadata.yml
               - Self-supervised Learning Is More Robust to Dataset Imbalance: docs/papers/2021/2110.05025/metadata.yml
               - Convergence:
-                - On the Convergence of Adam and Beyond: docs/papers/2019/1904.09237/metadata.yml
+                - AMSGrad: docs/papers/2019/1904.09237/metadata.yml
                 - A Simple Convergence Proof of Adam and Adagrad: docs/papers/2020/2003.02395/metadata.yml
                 - Convergence of Adam under Relaxed Assumptions: docs/papers/2023/2304.13972/metadata.yml
             - Coordinate Descent:
@@ -232,8 +232,8 @@
               - The Speed-Robustness Trade-Off for First-Order Methods with Additive Gradient Noise: docs/papers/2021/2109.05059/metadata.yml
             - Stochastic Approximation:
               - Robbins-Monro Stochastic Approximation: docs/papers/1951/1951.robbins.a_stochastic_approximation_method/metadata.yml
-              - On Stochastic Approximation: docs/papers/1956/1956.dvoretzky.on_stochastic_approximation/metadata.yml
-              - New Stochastic Approximation Type Procedures: docs/papers/1990/1990.polyak.new_stochastic_approximation_type/metadata.yml
+              - Dvoretzky Stochastic Approximation Theorem: docs/papers/1956/1956.dvoretzky.on_stochastic_approximation/metadata.yml
+              - Polyak Averaging: docs/papers/1990/1990.polyak.new_stochastic_approximation_type/metadata.yml
             - Stochastic Gradient Descent (SGD):
               - "Escaping Local Minima With Stochastic Noise": docs/papers/2021/2021.harshvardhan.escaping_local_minima_with/metadata.yml
               - Stochastic Gradient Descent Tricks: docs/papers/2012/2012.bottou.stochastic_gradient_descent_tricks/metadata.yml

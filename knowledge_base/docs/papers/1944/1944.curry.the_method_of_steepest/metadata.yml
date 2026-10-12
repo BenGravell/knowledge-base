@@ -1,6 +1,6 @@
 title: >
   The Method of Steepest Descent for Non-Linear Minimization Problems
-algorithm: Steepest Descent
+algorithm: Gradient Descent (Curry)
 authors:
   - Haskell B. Curry
 year: 1944

@@ -1,6 +1,6 @@
 title: >
   Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization
-algorithm: II
+algorithm: 'Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization'
 authors:
   - Jason M. Altschuler
   - Pablo A. Parrilo

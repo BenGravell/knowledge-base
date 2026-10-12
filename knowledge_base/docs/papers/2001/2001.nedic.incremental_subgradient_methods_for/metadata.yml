@@ -1,6 +1,6 @@
 title: >
   Incremental Subgradient Methods for Nondifferentiable Optimization
-algorithm: Incremental Subgradient Method
+algorithm: Incremental Subgradient Methods for Nondifferentiable Optimization
 authors:
   - Angelia Nedic
   - Dimitri P. Bertsekas
