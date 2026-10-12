@@ -986,7 +986,7 @@
       .filter(field => state[field])
       .map(field => `${fieldConfig[field].label}: ${state[field]}`);
     if (active.length) return active.join(' / ');
-    return state.q ? '' : 'All Papers';
+    return '';
   }
 
   function metadataKicker() {
