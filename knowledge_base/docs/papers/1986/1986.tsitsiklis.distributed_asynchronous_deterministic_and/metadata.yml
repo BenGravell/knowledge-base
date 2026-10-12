@@ -1,6 +1,6 @@
 title: >
   Distributed Asynchronous Deterministic and Stochastic Gradient Optimization Algorithms
-algorithm: Distributed Asynchronous Gradient Optimization
+algorithm: Distributed Asynchronous Deterministic and Stochastic Gradient Optimization Algorithms
 authors:
   - J. Tsitsiklis
   - D. Bertsekas

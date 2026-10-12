@@ -1,6 +1,6 @@
 title: >
   An Interior-Point Method for Large-Scale L1-Regularized Least Squares
-algorithm: "L1-Regularized Least Squares Interior-Point Method"
+algorithm: An Interior-Point Method for Large-Scale -Regularized Least Squares
 authors:
   - "Seung-Jean Kim"
   - "K. Koh"

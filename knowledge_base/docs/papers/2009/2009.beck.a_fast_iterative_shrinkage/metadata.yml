@@ -1,6 +1,6 @@
 title: >
   A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems
-algorithm: "Fast Iterative Shrinkage-Thresholding Algorithm"
+algorithm: FISTA
 authors:
   - "Amir Beck"
   - "Marc Teboulle"

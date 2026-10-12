@@ -1,6 +1,6 @@
 title: >
   Lyapunov Functions for First-Order Methods: Tight Automated Convergence Guarantees
-algorithm: Lyapunov Functions for First-Order Methods
+algorithm: 'Lyapunov Functions for First-Order Methods: Tight Automated Convergence Guarantees'
 authors:
   - Adrien Taylor
   - Bryan Van Scoy

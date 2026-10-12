@@ -269,7 +269,7 @@
             - Control-theoretic Analysis:
               - Analysis and Design of Optimization Algorithms via IQC: docs/papers/2014/1408.3595/metadata.yml
               - Control Interpretations for First-Order Optimization Methods: docs/papers/2017/1703.01670/metadata.yml
-              - "Lyapunov Functions for First-Order Methods: Tight Automated Convergence Guarantees": docs/papers/2018/1803.06073/metadata.yml
+              - 'Lyapunov Functions for First-Order Methods: Tight Automated Convergence Guarantees': docs/papers/2018/1803.06073/metadata.yml
           - Second-order Methods:
             - Natural Gradient Methods:
               - Natural Gradient Descent: docs/papers/1998/1998.amari.natural_gradient_works_efficiently/metadata.yml
@@ -285,7 +285,7 @@
               - A Note on the Convergence of Newton's Method: docs/papers/1974/1974.rall.a_note_on_the/metadata.yml
               - OPTAMI: docs/papers/2024/2410.04083/metadata.yml
               - "Superfast Second-Order Methods for Unconstrained Convex Optimization": docs/papers/2021/2021.nesterov.superfast_second_order_methods/metadata.yml
-              - "Verification of Sequential Convex Programming for Parametric Non-convex Optimization": docs/papers/2025/2511.10622/metadata.yml
+              - Verification of Sequential Convex Programming for Parametric Non-convex Optimization: docs/papers/2025/2511.10622/metadata.yml
               - Regularized Newton Method:
                 - Levenberg-Marquardt: docs/papers/1944/1944.levenberg.a_method_for_the/metadata.yml
                 - Marquardt least-squares method: docs/papers/1963/1963.marquardt.an_algorithm_for_least/metadata.yml
@@ -303,7 +303,7 @@
               - "Midpoint Newton Method, cubic convergence analysis": docs/papers/2004/2004.homeier.a_modified_newton_method/metadata.yml
             - Halley's Method and High-Order Methods:
               - Multivariate Halley method: docs/papers/1985/1985.cuyt.computational_implementation_of_the/metadata.yml
-              - Iterative Procedures for Nonlinear Integral Equations: docs/papers/1965/1965.anderson.iterative_procedures_for_nonlinear/metadata.yml
+              - Anderson Acceleration: docs/papers/1965/1965.anderson.iterative_procedures_for_nonlinear/metadata.yml
               - "Geometry of Halley's Method": docs/papers/1995/1995.scavo.on_the_geometry_of/metadata.yml
               - Super-Halley method: docs/papers/2001/2001.gutierrez.an_acceleration_of_newtons/metadata.yml
               - Generalized Halley method: docs/papers/2008/2008.albeanu.on_the_generalized_halley/metadata.yml
@@ -311,7 +311,7 @@
               - Chebyshev-Halley method with gradient regularization: docs/papers/2025/2025.xiao.a_chebyshev_halley_method/metadata.yml
           - Trust Region Methods:
             - "Recent advances in trust region algorithms": docs/papers/2015/2015.yuan.recent_advances_in_trust/metadata.yml
-            - "Beyond Nonconvexity: A Universal Trust-Region Method with New Analyses": docs/papers/2023/2311.11489/metadata.yml
+            - 'Beyond Nonconvexity: A Universal Trust-Region Method with New Analyses': docs/papers/2023/2311.11489/metadata.yml
           - Proximal Methods:
             - FISTA: docs/papers/2009/2009.beck.a_fast_iterative_shrinkage/metadata.yml
             - An Interior-Point Method for Large-Scale -Regularized Least Squares: docs/papers/2007/2007.kim.an_interior_point_method/metadata.yml
@@ -322,19 +322,19 @@
             - Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers: docs/papers/2011/2011.boyd.distributed_optimization_and_statistical/metadata.yml
             - Gradient Methods for Minimizing Composite Functions: docs/papers/2012/2012.nesterov.gradient_methods_for_minimizing/metadata.yml
             - Universal Gradient Methods for Convex Optimization Problems: docs/papers/2014/2014.nesterov.universal_gradient_methods_for/metadata.yml
-            - "On the Douglas-Rachford Splitting Method and the Proximal Point Algorithm for Maximal Monotone Operators": docs/papers/1992/1992.eckstein.on_the_douglas_rachford/metadata.yml
+            - Douglas-Rachford Splitting: docs/papers/1992/1992.eckstein.on_the_douglas_rachford/metadata.yml
         - Robust & Stochastic Optimization:
           - "Robust convex optimization": docs/papers/1998/1998.ben_tal.robust_convex_optimization/metadata.yml
           - Scenario Optimization:
-            - "Uncertain Convex Programs: Randomized Solutions and Confidence Levels": docs/papers/2004/2004.calafiore.uncertain_convex_programs_randomized/metadata.yml
+            - 'Uncertain Convex Programs: Randomized Solutions and Confidence Levels': docs/papers/2004/2004.calafiore.uncertain_convex_programs_randomized/metadata.yml
             - The Scenario Approach to Robust Control Design: docs/papers/2006/2006.calafiore.the_scenario_approach_to/metadata.yml
             - Scenario Approach Feasibility Bound: docs/papers/2008/2008.campi.the_exact_feasibility_of/metadata.yml
             - Performance Bounds for the Scenario Approach and an Extension to a Class of Non-convex Programs: docs/papers/2013/1307.0345/metadata.yml
-            - "The Scenario Approach: A Tool at the Service of Data-Driven Decision Making": docs/papers/2021/2021.campi.the_scenario_approach_a/metadata.yml
+            - 'The Scenario Approach: A Tool at the Service of Data-Driven Decision Making': docs/papers/2021/2021.campi.the_scenario_approach_a/metadata.yml
           - Distributionally Robust Optimization:
             - "Moment-based distributionally robust optimization": docs/papers/2010/2010.delage.distributionally_robust_optimization_under/metadata.yml
             - Min-max inventory with moment information: docs/papers/1957/1957.scarf.a_min_max_solution/metadata.yml
-            - "Data-driven Distributionally Robust Optimization Using the Wasserstein Metric: Performance Guarantees and Tractable Reformulations": docs/papers/2015/1505.05116/metadata.yml
+            - Wasserstein DRO: docs/papers/2015/1505.05116/metadata.yml
             - Distributionally Robust Logistic Regression: docs/papers/2015/1509.09259/metadata.yml
             - "From Data to Decisions: Distributionally Robust Optimization Is Optimal": docs/papers/2017/1704.04118/metadata.yml
             - Data-Driven Chance Constrained Programs over Wasserstein Balls: docs/papers/2018/1809.00210/metadata.yml
@@ -360,14 +360,14 @@
           - "Ordered Risk Minimization: Learning More from Less Data": docs/papers/2023/2303.09196/metadata.yml
           - An Introduction to MCMC for Machine Learning: docs/papers/2003/2003.andrieu.an_introduction_to_mcmc/metadata.yml
         - Minimax & Game Theory:
-          - On General Minimax Theorems: docs/papers/1958/1958.sion.on_general_minimax_theorems/metadata.yml
+          - Sion Minimax Theorem: docs/papers/1958/1958.sion.on_general_minimax_theorems/metadata.yml
           - "Elementary Proof for Sion's Minimax Theorem": docs/papers/1988/1988.komiya.elementary_proof_for_sions/metadata.yml
           - Subgradient Methods for Saddle-Point Problems: docs/papers/2009/2009.nedic.subgradient_methods_for_saddle/metadata.yml
           - "Near-optimal Local Convergence of Alternating Gradient Descent-Ascent for Minimax Optimization": docs/papers/2021/2102.09468/metadata.yml
           - "The First Optimal Algorithm for Smooth and Strongly-Convex-Strongly-Concave Minimax Optimization": docs/papers/2022/2205.05653/metadata.yml
         - Distributed Optimization:
           - "A survey of distributed optimization": docs/papers/2019/2019.yang.a_survey_of_distributed/metadata.yml
-          - "Distributed Asynchronous Deterministic and Stochastic Gradient Optimization Algorithms": docs/papers/1986/1986.tsitsiklis.distributed_asynchronous_deterministic_and/metadata.yml
+          - Distributed Asynchronous Deterministic and Stochastic Gradient Optimization Algorithms: docs/papers/1986/1986.tsitsiklis.distributed_asynchronous_deterministic_and/metadata.yml
           - Perturbed Iterate Analysis for Asynchronous Stochastic Optimization: docs/papers/2015/1507.06970/metadata.yml
           - Fast Linear Iterations for Distributed Averaging: docs/papers/2003/2003.xiao.fast_linear_iterations_for/metadata.yml
           - A Scheme for Robust Distributed Sensor Fusion Based on Average Consensus: docs/papers/2005/2005.xiao.a_scheme_for_robust/metadata.yml
@@ -392,7 +392,7 @@
               - Differentiating through a Quadratic Cone Program: docs/papers/2025/2508.17522/metadata.yml
           - Symbolic Differentiation:
             - Early Analytical Differentiation:
-              - Analytical Differentiation on a Digital Computer: docs/papers/1953/1953.nolan.analytical_differentiation_on_a/metadata.yml
+              - Analytical Differentiation: docs/papers/1953/1953.nolan.analytical_differentiation_on_a/metadata.yml
               - Kahrimanian Differentiator: docs/papers/1953/1953.kahrimanian.analytical_differentiation_by_a/metadata.yml
               - Analytic Differentiation by Computer: docs/papers/1962/1962.hanson.analytic_differentiation_by_computer/metadata.yml
             - Complexity and AD Boundary:
@@ -401,14 +401,14 @@
               - Automatic-Symbolic Differentiation Equivalence: docs/papers/2019/1904.02990/metadata.yml
       - Combinatorial Optimization:
         - Complexity Theory:
-          - "Reducibility among Combinatorial Problems": docs/papers/1972/1972.karp.reducibility_among_combinatorial_problems/metadata.yml
+          - Reducibility among Combinatorial Problems: docs/papers/1972/1972.karp.reducibility_among_combinatorial_problems/metadata.yml
           - On the Resemblance and Containment of Documents: docs/papers/1997/1997.broder.on_the_resemblance_and/metadata.yml
         - Covering Problems:
           - Randomized Greedy Algorithms for Covering Problems: docs/papers/2018/2018.gao.randomized_greedy_algorithms_for/metadata.yml
         - Traveling Salesman Problems:
           - Held-Karp Dynamic Programming: docs/papers/1961/1961.held.a_dynamic_programming_approach/metadata.yml
-          - "Dynamic Programming Treatment of the Travelling Salesman Problem": docs/papers/1962/1962.bellman.dynamic_programming_treatment_of/metadata.yml
-          - "The traveling salesman problem: An overview of exact and approximate algorithms": docs/papers/1992/1992.laporte.the_traveling_salesman_problem/metadata.yml
+          - Bellman-Held-Karp Dynamic Programming: docs/papers/1962/1962.bellman.dynamic_programming_treatment_of/metadata.yml
+          - Traveling Salesman Problem Survey: docs/papers/1992/1992.laporte.the_traveling_salesman_problem/metadata.yml
           - Complete MT-TSP-O algorithm: docs/papers/2024/2409.09852/metadata.yml
           - "Lazy IRG": docs/papers/2026/2026.bhat.lazy_anytime_planning_for/metadata.yml
         - Assignment Problems:
@@ -427,7 +427,7 @@
             - CVX Base:
               - Disciplined Convex Programming: docs/papers/2006/2006.grant.disciplined_convex_programming/metadata.yml
               - Disciplined Geometric Programming: docs/papers/2018/1812.04074/metadata.yml
-              - A Tutorial on Geometric Programming: docs/papers/2007/2007.boyd.a_tutorial_on_geometric/metadata.yml
+              - Geometric Programming: docs/papers/2007/2007.boyd.a_tutorial_on_geometric/metadata.yml
               - Graph Implementations: docs/papers/2008/2008.grant.graph_implementations_for_nonsmooth/metadata.yml
               - CVXPY: docs/papers/2016/1603.00943/metadata.yml
               - SnapVX: docs/papers/2015/1509.06397/metadata.yml

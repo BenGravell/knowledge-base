@@ -1,6 +1,6 @@
 title: >
   Distributionally Robust Joint Chance Constraints with Second-Order Moment Information
-algorithm: Worst-Case CVaR Approximation
+algorithm: Distributionally Robust Joint Chance Constraints with Second-order Moment Information
 authors:
   - Steve Zymler
   - Daniel Kuhn

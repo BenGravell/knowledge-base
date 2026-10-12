@@ -1,6 +1,6 @@
 title: >
   Fast Exact Multiplication by the Hessian
-algorithm: R-operator Hessian-Vector Products
+algorithm: Fast Exact Multiplication by the Hessian
 authors:
   - Barak A. Pearlmutter
 year: 1994

@@ -1,6 +1,6 @@
 title: >
   A Regularized Newton Method without Line Search for Unconstrained Optimization
-algorithm: Regularized Newton Method
+algorithm: A Regularized Newton Method without Line Search for Unconstrained Optimization
 authors:
 - Kenji Ueda
 - Nobuo Yamashita
