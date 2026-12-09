@@ -1,0 +1,19 @@
+title: >
+  Sampling-based Kinodynamic Planning with World Models
+algorithm:
+authors:
+  - Yitian Gao
+  - Hanlan Yang
+  - Zachary Kingston
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2610.12910"
+tags:
+abstract: >
+  Visual world models predict the consequences of actions from images, but planning with them is typically done by optimizers such as CEM and MPPI. However, these optimizers stall on long-horizon tasks where progress requires motion the objective does not reward, such as moving around a block before pushing it. This paper revisits kinodynamic sampling-based motion planning for world models, using the learned model as the propagator of a tree search in latent space. Our key insight is that the sampling strategies devised for high-dimensional search in configuration space apply directly to the latent space of a world model, where they rapidly expand through intermediate states that myopic optimizers never sample. We present two exploration strategies for the high-dimensional latent space, nearest-neighbor-guided RRT and projection-based KPIECE, with GPU-native batched expansion for efficient device utilization. We evaluate with an off-the-shelf DINO-WM on four simulated domains and a real-world block-pushing task. Our approaches match or exceed the success rate of CEM and MPPI at up to 13.8x lower planning time in simulation, and improve the success rate by 20% on the real robot.
+summary: ''
+link: https://arxiv.org/pdf/2610.12910
+links_alt:
+audit_status: raw

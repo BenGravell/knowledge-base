@@ -1,0 +1,19 @@
+title: >
+  FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control
+algorithm:
+authors:
+  - Santosh Mohan Rajkumar
+  - Debdipta Goswami
+  - Stephanie Stockar
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2611.13766"
+tags:
+abstract: >
+  We present FAME-QP, a GPU-accelerated solver for dense quadratic programs arising in linear model predictive control. FAME-QP combines constraint-dependent operator representations with fused single- and two-kernel iterations replayed through CUDA graphs, automatically selecting the execution configuration through device calibration and problem-specific timing. It probes a cached operator bank to select the initial penalty and updates operators lazily when problem matrices change. Numerical benchmarks and simulated humanoid and quadrotor control experiments demonstrate reduced latency relative to competing GPU solvers while maintaining solution accuracy and control performance.
+summary: ''
+link: https://arxiv.org/pdf/2611.13766
+links_alt:
+audit_status: raw

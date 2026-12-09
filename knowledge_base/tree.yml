@@ -120,6 +120,7 @@
             - Stochastic First-Order Methods with Random Constraint Projection: docs/papers/2016/2016.wang.stochastic_first_order_methods/metadata.yml
             - Shampoo: docs/papers/2018/1802.09568/metadata.yml
             - "SOAP: Improving and Stabilizing Shampoo Using Adam": docs/papers/2024/2409.11321/metadata.yml
+            - Global Convergence of Sampling-Based Nonconvex Optimization through Diffusion-Style Smoothing: docs/papers/2026/2605.16520/metadata.yml
             - Direct Search & Pattern Search:
               - Rosenbrock's Method: docs/papers/1960/1960.rosenbrock.an_automatic_method_for/metadata.yml
               - Powell's Method: docs/papers/1964/1964.powell.an_efficient_method_for/metadata.yml
@@ -461,6 +462,7 @@
             - Embedded Code Generation Using the OSQP Solver: docs/papers/2017/2017.banjac.embedded_code_generation_using/metadata.yml
             - PIQP: docs/papers/2023/2304.00290/metadata.yml
             - "ElastiQP: An Always-Feasible QP Solver for Constrained Robot Control": docs/papers/2026/2609.19080/metadata.yml
+            - Efficient ADMM for Soft-Constrained Quadratic Programs via Generalized Slack Projections: docs/papers/2026/2610.35631/metadata.yml
             - Newton-PIPG: docs/papers/2025/2503.22131/metadata.yml
             - An Operator Splitting Method for Large-Scale CVaR-Constrained Quadratic Programs: docs/papers/2025/2504.10814/metadata.yml
             - A High-Performant Multi-Parametric Quadratic Programming Solver: docs/papers/2024/2404.05511/metadata.yml
@@ -672,6 +674,7 @@
             - RRT*_MotionPrimitives: docs/papers/2018/1809.02399/metadata.yml
             - BB-RRT: docs/papers/2022/2210.01744/metadata.yml
             - FLASK: docs/papers/2026/2603.16059/metadata.yml
+            - "DFLAT: Model-based Diffusion on Differentially Flat Spaces for Long-Horizon Trajectory Optimization": docs/papers/2026/2611.33586/metadata.yml
             - "KDF: Kinodynamic Motion Planning via Geometric Sampling-Based Algorithms and Funnel Control": docs/papers/2023/2023.verginis.kdf_kinodynamic_motion_planning/metadata.yml
             - Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation: docs/papers/2026/2605.21811/metadata.yml
             - Completeness of Randomized Kinodynamic Planners with State-based Steering: docs/papers/2015/1511.05259/metadata.yml
@@ -689,6 +692,7 @@
             - RANS-RRT*: docs/papers/2021/2103.05572/metadata.yml
             - R3T: docs/papers/2020/2020.wu.r3t_rapidly_exploring_random/metadata.yml
             - "Efficient Nearest-Neighbor Search for Dynamical Systems with Nonholonomic Constraints": docs/papers/2017/1709.07610/metadata.yml
+            - "nanoflann: A Header-Only KD-Tree Library for Exact Nearest-Neighbor Search on Compile-Time Product Manifolds": docs/papers/2026/2610.15215/metadata.yml
             - "Kinodynamic motion planning: connecting exploration trees using trajectory optimization Methods": docs/papers/2004/2004.lamiraux.kinodynamic_motion_planning_connecting/metadata.yml
             - "Optimal motion planning with the half-car dynamical model for autonomous high-speed driving": docs/papers/2013/2013.jeon.optimal_motion_planning_with/metadata.yml
             - "Randomized Kinodynamic Motion Planning with Moving Obstacles": docs/papers/2002/2002.hsu.randomized_kinodynamic_motion_planning/metadata.yml
@@ -714,6 +718,7 @@
             - SPP-GCS: docs/papers/2021/2101.11565/metadata.yml
             - A Unified and Scalable Method for Optimization over Graphs of Convex Sets: docs/papers/2025/2510.20184/metadata.yml
             - GCS: docs/papers/2022/2205.04422/metadata.yml
+            - Graphs of Trajectory Bundles for Nonlinear Motion Planning: docs/papers/2026/2610.32365/metadata.yml
             - "ADMM-based Continuous Trajectory Optimization in Graphs of Convex Sets": docs/papers/2026/2603.11335/metadata.yml
             - "Planning Locally Optimal, Curvature-constrained Trajectories in 3D Using Sequential Convex Optimization": docs/papers/2014/2014.duan.planning_locally_optimal_curvature/metadata.yml
             - Motion Planning for Autonomous Vehicles Using Optimization over Graphs of Convex Sets: docs/papers/2026/2605.14199/metadata.yml
@@ -796,6 +801,7 @@
                 - "MP-MPPI: A Motion Primitive Guided Sampling-Based Optimizer for Model Predictive Control": docs/papers/2026/2607.06123/metadata.yml
                 - Low Frequency Sampling in Model Predictive Path Integral Control: docs/papers/2024/2024.vlahov.low_frequency_sampling_in/metadata.yml
                 - Finite-Sample Closed-Loop Stability of Model Predictive Path Integral Control for Linear Time-Invariant Systems: docs/papers/2026/2607.04006/metadata.yml
+                - Exploration as Feedback in Model Predictive Path Integral Control: docs/papers/2026/2611.19252/metadata.yml
               - Variance Reduction:
                 - Variance-Reduced Model Predictive Path Integral via Quadratic Model Approximation: docs/papers/2026/2602.03639/metadata.yml
                 - Sampling-based Model Predictive Control Using Trust Regions: docs/papers/2026/2605.07801/metadata.yml
@@ -808,6 +814,7 @@
                 - Dynamic Risk-Aware MPPI for Mobile Robots in Crowds via Efficient Monte Carlo Approximations: docs/papers/2025/2506.21205/metadata.yml
               - Safety & Uncertainty Handling:
                 - DBaS-Log-MPPI: docs/papers/2025/2504.06437/metadata.yml
+                - Reachability-Guided Sequential Quadratic Programming-Guarded Model Predictive Path Integral for Safe Nonlinear Predictive Control: docs/papers/2026/2610.04406/metadata.yml
                 - "Corridor MPC: Towards Optimal and Safe Trajectory Tracking": docs/papers/2022/2022.roque.corridor_mpc_towards_optimal/metadata.yml
                 - "From Data to Safe Mobile Robot Navigation: An Efficient and Modular Robust MPC Design Pipeline": docs/papers/2025/2508.07045/metadata.yml
                 - PA-MPPI: docs/papers/2025/2509.14978/metadata.yml
@@ -826,6 +833,7 @@
             - "Path Integral Policy Improvement: An Information-Geometric Approach": docs/papers/2020/2020.varnai.path_integral_policy_improvement/metadata.yml
             - "Generative Models From and For Sampling-Based MPC: A Bootstrapped Approach For Adaptive Contact-Rich Manipulation": docs/papers/2025/2510.14643/metadata.yml
             - "Sampling-Based Control via Entropy-Regularized Optimal Transport": docs/papers/2026/2605.02147/metadata.yml
+            - Sampling-based Model Predictive Control as Sequential Monte Carlo Inference: docs/papers/2026/2611.10877/metadata.yml
             - "Uncertainty Guided Exploratory Trajectory Optimization for Sampling-Based Model Predictive Control": docs/papers/2026/2604.12149/metadata.yml
             - "On Surprising Effects of Risk-Aware Domain Randomization for Contact-Rich Sampling-based Predictive Control": docs/papers/2026/2605.03290/metadata.yml
             - DROP: docs/papers/2024/2409.14562/metadata.yml
@@ -884,6 +892,8 @@
             - "Primal-Dual iLQR": docs/papers/2024/2403.00748/metadata.yml
             - "Primal-Dual iLQR (GPU)": docs/papers/2025/2506.07823/metadata.yml
             - Crocoddyl: docs/papers/2019/1909.04947/metadata.yml
+            - "LEAP: Gradient Flow Augmented Lagrangian Trajectory Optimization for Contact Constrained Robots": docs/papers/2026/2610.20936/metadata.yml
+            - "FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization": docs/papers/2026/2612.00757/metadata.yml
             - CL-SQP: docs/papers/2021/2109.07081/metadata.yml
             - ProxDDP: docs/papers/2023/2023.jallet.proxddp_proximal_constrained_trajectory/metadata.yml
             - "Real-time Constrained Trajectory Optimization in Robotics: Theory, Implementation and Applications (Wilson Jallet PhD Dissertation)": docs/papers/2024/2024.jallet.real_time_constrained_trajectory/metadata.yml
@@ -920,6 +930,7 @@
             - "Tube NMPC Obstacle Avoidance": docs/papers/2018/2018.garimella.robust_obstacle_avoidance_using/metadata.yml
           - Real-Time, Parallel & Certifiable Trajectory Optimization:
             - STROM: docs/papers/2024/2406.05846/metadata.yml
+            - "socx: GPU-Accelerated Chance-Constrained Stochastic Optimal Control Using JAX": docs/papers/2026/2610.40427/metadata.yml
             - "Parallel-in-Time Nonlinear Optimal Control via GPU-native Sequential Convex Programming": docs/papers/2026/2603.10711/metadata.yml
           - Trajectory Optimization on Point Clouds:
             - "Grasping Trajectory Optimization with Point Clouds": docs/papers/2024/2403.05466/metadata.yml
@@ -982,6 +993,7 @@
           - SBP-Guided MPC: docs/papers/2019/2019.hannigan.sbp_guided_mpc_to/metadata.yml
           - RRT-MPPI: docs/papers/2023/2301.13143/metadata.yml
           - SETS: docs/papers/2024/2412.11270/metadata.yml
+          - "PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots": docs/papers/2026/2611.18110/metadata.yml
           - MCTS Behavior Planner: docs/papers/2023/2310.12075/metadata.yml
           - "Policy Gradient Search: Online Planning and Expert Iteration without Search Trees": docs/papers/2019/1904.03646/metadata.yml
           - The Grand Challenge of Computer Go: docs/papers/2012/2012.gelly.the_grand_challenge_of/metadata.yml
@@ -1039,6 +1051,7 @@
           - "Risk Bounded Nonlinear Robot Motion Planning with Integrated Perception & Control": docs/papers/2022/2201.01483/metadata.yml
           - Safe output-feedback motion planning: docs/papers/2022/2206.06553/metadata.yml
           - "Distributionally Robust CVaR-Based Safety Filtering for Motion Planning in Uncertain Environments": docs/papers/2023/2309.08821/metadata.yml
+          - "ColNav: Uncertainty-Aware Spacetime Collision Checking with Bounding Volume Hierarchies": docs/papers/2026/2611.11646/metadata.yml
           - From Prediction Uncertainty to Conformalized Distance Fields for Safe Motion Planning: docs/papers/2026/2607.00776/metadata.yml
           - Provably Safe Motion Planning under Unknown Disturbances: docs/papers/2026/2605.26625/metadata.yml
           - Fail-Safe Motion Planning of Autonomous Vehicles: docs/papers/2016/2016.magdici.fail_safe_motion_planning/metadata.yml
@@ -1071,6 +1084,7 @@
           - "What Probing Reveals about Autonomous Driving: Linking Internal Prediction Errors to Ego Planning": docs/papers/2026/2606.31106/metadata.yml
           - Autonomous Vehicle Decision-Making and Monitoring Based on Signal Temporal Logic and Mixed-Integer Programming: docs/papers/2020/2020.sahin.autonomous_vehicle_decision_making/metadata.yml
           - MIP-DM: docs/papers/2023/2308.10069/metadata.yml
+          - Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control: docs/papers/2026/2610.16326/metadata.yml
           - Interaction-Aware MPC: docs/papers/2023/2301.05393/metadata.yml
           - Interactive Joint Planning: docs/papers/2023/2310.18301/metadata.yml
           - Planning by Simulation: docs/papers/2024/2411.09887/metadata.yml
@@ -1117,6 +1131,7 @@
             - "PISTO: Proximal Inference for Stochastic Trajectory Optimization": docs/papers/2026/2605.07215/metadata.yml
             - Flow Planner: docs/papers/2025/2510.11083/metadata.yml
             - Learning Interaction-aware Guidance Policies for Motion Planning in Dense Traffic Scenarios: docs/papers/2021/2107.04538/metadata.yml
+            - Runtime Safety Assurance for Learning-enabled Control of Autonomous Driving Vehicles: docs/papers/2021/2109.13446/metadata.yml
             - CATG: docs/papers/2025/2510.26292/metadata.yml
             - "Flow-matching direct control policies": docs/papers/2026/2605.14832/metadata.yml
         - Frameworks:
@@ -1129,6 +1144,7 @@
           - RoaD: docs/papers/2025/2512.01993/metadata.yml
           - CarPLAN: docs/papers/2026/2603.12607/metadata.yml
           - What Matters for Scalable and Robust Learning in End-to-End Driving Planners?: docs/papers/2026/2603.15185/metadata.yml
+          - "Drive-JEPA: Video JEPA Meets Multimodal Trajectory Distillation for End-to-End Driving": docs/papers/2026/2601.22032/metadata.yml
           - Generalized Trajectory Scoring: docs/papers/2025/2506.06664/metadata.yml
           - PLAN-S: docs/papers/2026/2606.06014/metadata.yml
           - Transitioning from Rule-Based to ML-Powered Motion Planning: docs/papers/2025/2025.hu.technically_speaking_transitioning_from/metadata.yml        
@@ -1201,6 +1217,7 @@
           - Planning and Decision-Making for Autonomous Vehicles: docs/papers/2018/2018.schwarting.planning_and_decision_making/metadata.yml
           - End-to-end autonomous driving survey: docs/papers/2023/2306.16927/metadata.yml
           - "ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving": docs/papers/2026/2604.02714/metadata.yml
+          - "GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving": docs/papers/2026/2612.05215/metadata.yml
           - Asymptotically Optimal Sampling-Based Motion Planning Methods: docs/papers/2020/2009.10484/metadata.yml
           - "Motion Planning for Autonomous Driving: The State of the Art and Future Perspectives": docs/papers/2023/2303.09824/metadata.yml
           - A Comparative Study of Rapidly-exploring Random Tree Algorithms Applied to Ship Trajectory Planning and Behavior Generation: docs/papers/2024/2403.01194/metadata.yml
@@ -1221,6 +1238,8 @@
           - nuPlan (2024): docs/papers/2024/2403.04133/metadata.yml
           - Diverse Complexity Measures for Dataset Curation in Self-driving: docs/papers/2021/2101.06554/metadata.yml
           - WOD-E2E: docs/papers/2025/2510.26125/metadata.yml
+          - "The highD Dataset: A Drone Dataset of Naturalistic Vehicle Trajectories on German Highways for Validation of Highly Automated Driving Systems": docs/papers/2018/2018.krajewski.the_highd_dataset_a/metadata.yml
+          - "The exiD Dataset: A Real-World Trajectory Dataset of Highly Interactive Highway Scenarios in Germany": docs/papers/2022/2022.moers.the_exid_dataset_a/metadata.yml
           - Benchmarking Sampling-, Search-, and Optimization-based Approaches for Time-Optimal Kinodynamic Mobile Robot Motion Planning: docs/papers/2022/2022.honig.benchmarking_sampling_search_and/metadata.yml
           - Results of the 2023 CommonRoad Motion Planning Competition for Autonomous Vehicles: docs/papers/2024/2411.06425/metadata.yml
         - Frameworks:
@@ -1291,6 +1310,7 @@
           - Perception-Based Sampled-Data Optimization of Dynamical Systems: docs/papers/2023/2023.cothren.perception_based_sampled_data/metadata.yml
           - "Augmented Lagrangian Methods as Layered Control Architectures": docs/papers/2023/2311.06404/metadata.yml
           - "Towards a Theory of Control Architecture: A quantitative framework for layered multi-rate control": docs/papers/2024/2401.15185/metadata.yml
+          - Co-designing a Layered Control Architecture: docs/papers/2026/2610.20900/metadata.yml
         - Complexity & Hardness:
           - Complexity of Ten Decision Problems in Continuous Time Dynamical Systems: docs/papers/2012/1210.7420/metadata.yml
         - Biological Systems:
@@ -1410,9 +1430,13 @@
               - TinySDP: docs/papers/2026/2605.13748/metadata.yml
             - GPU-Accelerated MPC Solvers:
               - MPCGPU: docs/papers/2023/2309.08079/metadata.yml
+              - "CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control": docs/papers/2026/2610.41021/metadata.yml
+              - "FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control": docs/papers/2026/2611.13766/metadata.yml
               - GATO: docs/papers/2025/2510.07625/metadata.yml
               - GPU Differentiable MPC: docs/papers/2025/2510.06179/metadata.yml
               - "TurboMPC": docs/papers/2026/2606.24039/metadata.yml
+              - "lapanda: A Matrix-Free Differentiable Solver for Nonconvex Constrained Optimization Layers": docs/papers/2026/2609.33630/metadata.yml
+              - Efficient Learning of Differentiable MPC Policies on the GPU via Smoothed ADMM and First-Order Reinforcement Learning: docs/papers/2026/2611.09937/metadata.yml
         - Nonlinear Control Design:
           - "Sliding mode control": docs/papers/1983/1983.slotine.tracking_control_of_nonlinear/metadata.yml
           - Nonlinear Control Synthesis by Convex Optimization: docs/papers/2004/2004.prajna.nonlinear_control_synthesis_by/metadata.yml
@@ -1420,6 +1444,7 @@
           - Partial Feedback Linearization: docs/papers/1994/1994.spong.partial_feedback_linearization_of/metadata.yml
       - Data-Driven Control:
         - "Fundamental Limitations of Data-Driven Control": docs/papers/2026/2608.01098/metadata.yml
+        - Influence Functions for Data Attribution in Linear System Identification and LQR Control: docs/papers/2025/2506.11293/metadata.yml
         - Behavioral Data-Driven Control:
           - Foundations:
             - Data-driven Simulation and Control: docs/papers/2008/2008.markovsky.data_driven_simulation_and/metadata.yml
@@ -1491,6 +1516,7 @@
             - Data-driven Control via Petersen’s Lemma: docs/papers/2022/2022.bisoffi.data_driven_control_via/metadata.yml
             - Sample Complexity of Data-Driven Stochastic LQR with Multiplicative Uncertainty: docs/papers/2020/2005.12167/metadata.yml                     
             - On the Sample Complexity of the Linear Quadratic Regulator: docs/papers/2017/1710.01688/metadata.yml
+            - Generalizable Output Feedback Optimal Control via Transformers without Explicit State Estimation: docs/papers/2026/2611.11815/metadata.yml
             - Provably Stable Learning Control of Linear Dynamics With Multiplicative Noise: docs/papers/2024/2024.coppens.provably_stable_learning_control/metadata.yml
             - Provably Stable Learning Control of Linear Dynamics with Multiplicative Noise: docs/papers/2022/2207.06062/metadata.yml
           - Physical Systems:
@@ -1650,6 +1676,7 @@
           - "How are policy gradient methods affected by the limits of control?": docs/papers/2022/2206.06863/metadata.yml
           - LQR:
             - Global Convergence of Policy Gradient Methods for LQR: docs/papers/2018/1801.05039/metadata.yml
+            - Optimization Landscape of Policy Gradient Methods for Discrete-time Static Output Feedback: docs/papers/2023/2310.19022/metadata.yml
             - Data-Driven Critic-Free Policy Iteration for Continuous-Time Linear Quadratic Regulation: docs/papers/2026/2607.08204/metadata.yml
             - Global Convergence of Policy Gradient Primal-dual Methods for Risk-constrained LQRs: docs/papers/2021/2104.04901/metadata.yml
             - LQR through the Lens of First Order Methods: docs/papers/2019/1907.08921/metadata.yml
@@ -1687,6 +1714,7 @@
           - LQR with Domain Randomization:
             - Policy Gradient for LQR with Domain Randomization: docs/papers/2025/2503.24371/metadata.yml
             - Policy Gradient over History-Dependent Policy Classes for LQR with Domain Randomization: docs/papers/2026/2609.16300/metadata.yml
+            - Policy Iteration for Domain Randomized Linear Quadratic Systems: docs/papers/2026/2609.04794/metadata.yml
             - On Globally Optimal Stochastic Policy Gradient Methods for Domain Randomized LQR Synthesis: docs/papers/2026/2603.14197/metadata.yml
           - Multi-task LQR:
             - Suboptimal Coverings for Continuous Spaces of Control Tasks: docs/papers/2021/2104.11865/metadata.yml
@@ -1950,6 +1978,7 @@
             - "Data-driven Approximate Dynamic Programming: A Linear Programming Approach": docs/papers/2017/2017.sutter.data_driven_approximate_dynamic/metadata.yml
             - "Sample Complexity of Episodic Fixed-Horizon Reinforcement Learning": docs/papers/2015/1510.08906/metadata.yml
             - Settling the Sample Complexity of Online Reinforcement Learning: docs/papers/2023/2307.13586/metadata.yml
+            - "Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective": docs/papers/2026/2610.41903/metadata.yml
             - The Statistical Complexity of Interactive Decision Making: docs/papers/2021/2112.13487/metadata.yml
             - "Unifying PAC and Regret: Uniform PAC Bounds for Episodic Reinforcement Learning": docs/papers/2017/1703.07710/metadata.yml
             - "When Simple Exploration Is Sample Efficient: Identifying Sufficient Conditions for Random Exploration to Yield PAC RL Algorithms": docs/papers/2018/1805.09045/metadata.yml
@@ -2009,6 +2038,8 @@
               - Building Explicit World Model for Zero-Shot Open-World Object Manipulation: docs/papers/2026/2603.13825/metadata.yml
               - Geometric Action Model for Robot Policy Learning: docs/papers/2026/2606.17046/metadata.yml
               - Hierarchical Planning with Latent World Models: docs/papers/2026/2604.03208/metadata.yml
+              - Sampling-based Kinodynamic Planning with World Models: docs/papers/2026/2610.12910/metadata.yml
+              - Search-Informed MPPI for Kinodynamic Motion Planning via Monte Carlo Tree Expansion: docs/papers/2026/2611.26763/metadata.yml
               - DINO-WM: docs/papers/2024/2411.04983/metadata.yml
               - "Do World Action Models Generalize Better than VLAs?": docs/papers/2026/2603.22078/metadata.yml
               - "Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation": docs/papers/2026/2606.17030/metadata.yml
@@ -2160,6 +2191,7 @@
       - Applications:
         - Manipulation & Grasping:
           - Learning Dexterous In-Hand Manipulation: docs/papers/2018/1808.00177/metadata.yml
+          - "The Reality Gap in Robotics: Challenges, Solutions, and Best Practices": docs/papers/2025/2510.20808/metadata.yml
           - Data-efficient Deep Reinforcement Learning for Dexterous Manipulation: docs/papers/2017/1704.03073/metadata.yml
           - Learning Awareness Models: docs/papers/2018/1804.06318/metadata.yml
           - Leveraging Demonstrations for Deep Reinforcement Learning on Robotics Problems with Sparse Rewards: docs/papers/2017/1707.08817/metadata.yml
@@ -2174,6 +2206,7 @@
           - REQ: docs/papers/2020/2010.08587/metadata.yml
         - Driving:
           - CaRL: docs/papers/2025/2504.17838/metadata.yml
+          - Can Policy Structure Compensate for Simplified Training Environments in Autonomous Driving?: docs/papers/2026/2612.02001/metadata.yml
           - RL Oscillation Dampening: docs/papers/2024/2402.17050/metadata.yml
           - Outracing champion Gran Turismo drivers with deep reinforcement learning: docs/papers/2022/2022.wurman.outracing_champion_gran_turismo/metadata.yml
           - Scaling Is All You Need: docs/papers/2023/2312.15122/metadata.yml
@@ -2315,9 +2348,11 @@
           - Multimodal Trajectory Predictions for Autonomous Driving Using Deep Convolutional Networks: docs/papers/2018/1809.10732/metadata.yml
           - Learning to Predict Lane Changes in Highway Scenarios Using Dynamic Filters on a Generic Traffic Representation: docs/papers/2018/2018.manttari.learning_to_predict_lane/metadata.yml
           - Trends in Motion Prediction Toward Deployable and Generalizable Autonomy: docs/papers/2025/2505.09074/metadata.yml
+          - "MoCAR: Motion-code Coordinate-aware AutoRegression for Continuous Trajectory Forecasting": docs/papers/2026/2610.06210/metadata.yml
           - Argoverse: docs/papers/2019/1911.02620/metadata.yml
           - Argoverse 2: docs/papers/2023/2301.00493/metadata.yml
           - TruckDrive: docs/papers/2026/2603.02413/metadata.yml
+          - Are We Ready for Snow-tonomous Driving? Challenges Toward Robust Automated Driving in Extreme Weather: docs/papers/2026/2611.15217/metadata.yml
           - KITScenes Multimodal: docs/papers/2026/2606.02956/metadata.yml
           - KITScenes LongTail: docs/papers/2026/2603.23607/metadata.yml
           - 123D: docs/papers/2026/2605.08084/metadata.yml
@@ -2552,6 +2587,7 @@
             - Clustering by Left-Stochastic Matrix Factorization: docs/papers/2011/2011.arora.clustering_by_left_stochastic/metadata.yml
           - Deep Embedding Clustering:
             - DEC: docs/papers/2015/1511.06335/metadata.yml
+            - "e-means: Outperforming k-means (in One-tenth the Epochs)": docs/papers/2026/2611.09501/metadata.yml
             - DEPICT: docs/papers/2017/1704.06327/metadata.yml
             - N2D: docs/papers/2019/1908.05968/metadata.yml
         - Dimensionality Reduction:
@@ -2782,6 +2818,9 @@
             - SpatialVLM: docs/papers/2024/2401.12168/metadata.yml
             - "FARM: Find Anything Using Relational Spatial Memory": docs/papers/2026/2606.15476/metadata.yml
             - "WildCity: A Real-World City-Scale Testbed for Rendering, Simulation, and Spatial Intelligence": docs/papers/2026/2607.06838/metadata.yml
+            - "Dash2Sim: Driving Simulation from in-the-wild Dashcam Videos in Work Zones": docs/papers/2026/2606.07366/metadata.yml
+            - "Argus: From Rasterized-Camera Self-Play to Real-Camera Driving": docs/papers/2026/2611.37876/metadata.yml
+            - "SidewalkBench: Benchmarking Visual Navigation on Urban Sidewalks": docs/papers/2026/2606.16953/metadata.yml
             - LocateAnything: docs/papers/2026/2605.27365/metadata.yml
             - CRS: docs/papers/2026/2605.20942/metadata.yml
         - Vision-language-action Models (VLA):
@@ -2818,6 +2857,7 @@
               - EMMA: docs/papers/2024/2410.23262/metadata.yml
             - Reasoning & Long-Tail Planning:
               - Alpamayo-R1: docs/papers/2025/2511.00088/metadata.yml
+              - "AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning": docs/papers/2025/2506.13757/metadata.yml
               - LCDrive: docs/papers/2025/2512.10226/metadata.yml
             - Efficient / Distilled Driving VLAs:
               - Fast-dDrive: docs/papers/2026/2605.23163/metadata.yml
@@ -2883,6 +2923,7 @@
           - GPUDrive: docs/papers/2024/2408.01584/metadata.yml
           - NAVSIM: docs/papers/2024/2406.15349/metadata.yml
           - Bench2Drive: docs/papers/2024/2406.03877/metadata.yml
+          - "Comfortably Stuck: Evaluation Pitfalls in Bench2Drive's Closed-Loop Protocol": docs/papers/2026/2610.21741/metadata.yml
           - NAVSIM v2: docs/papers/2025/2506.04218/metadata.yml
           - SimScale: docs/papers/2025/2511.23369/metadata.yml
         - Diffusion-based Generation:
@@ -2911,9 +2952,11 @@
         - QuadSwarm: docs/papers/2023/2306.09537/metadata.yml
       - Manipulation & Indoor Simulation:
         - RoboPlayground: docs/papers/2026/2604.05226/metadata.yml
+        - "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild": docs/papers/2026/2611.02497/metadata.yml
         - SceneSmith: docs/papers/2026/2602.09153/metadata.yml
       - KinDER: docs/papers/2026/2604.25788/metadata.yml
       - Dojo: docs/papers/2022/2203.00806/metadata.yml
+      - "Kamino: GPU-based Simulation of Rigid Multi-Body Physics with Kinematic Loops": docs/papers/2026/2603.16536/metadata.yml
       - MuJoCo Playground: docs/papers/2025/2502.08844/metadata.yml
       - Orbit: docs/papers/2023/2301.04195/metadata.yml
       - Cosmos World Foundation Model Platform for Physical AI: docs/papers/2025/2501.03575/metadata.yml

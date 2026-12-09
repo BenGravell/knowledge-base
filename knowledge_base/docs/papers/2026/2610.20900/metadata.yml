@@ -1,0 +1,20 @@
+title: >
+  Co-designing a Layered Control Architecture
+algorithm:
+authors:
+  - Chris Verhoek
+  - Charis Stamouli
+  - George J. Pappas
+  - Nikolai Matni
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2610.20900"
+tags:
+abstract: >
+  Layered control architectures (LCAs) are ubiquitous in complex engineering systems. However, in practice they are largely designed ad hoc and mostly dictated by the experience of the designer. This is because there is currently no systematic and practically applicable theory available to holistically design LCAs. Hence, systematically reasoning about the optimality, stability, and feasibility of the LCA design is not possible. We set a first step toward such a theory by presenting a framework for co-designing a two-layer LCA for a linear time-invariant plant. The resulting co-design problem optimizes over architectural design variables (e.g., reduced order model dimension and sampling ratio between the layers) and tuning-based design variables (e.g., the numerical values of the feedback gain or the matrices of the reduced order model), all subject to constraints that ensure stability, feasibility, and compute properties of the closed-loop LCA. The proposed formulation allows to make informed tradeoffs along the Pareto front traced over different axes of optimality, e.g., speed, accuracy or computational effort. We demonstrate the effect of making various tradeoffs in a simple numerical example.
+summary: ''
+link: https://arxiv.org/pdf/2610.20900
+links_alt:
+audit_status: raw

@@ -1,0 +1,20 @@
+title: >
+  Graphs of Trajectory Bundles for Nonlinear Motion Planning
+algorithm:
+authors:
+  - Joris Verhagen
+  - Jon Arrizabalaga
+  - Jana Tumova
+  - Zachary Manchester
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2610.32365"
+tags:
+abstract: >
+  We present the Graphs of Trajectory Bundles (GTB) method for motion planning of systems with nonlinear and black-box dynamics, combining sampling-based motion planning with trajectory optimization and graph search. Based on a graph-of-convex-sets decomposition of the workspace, GTB iteratively constructs a graph of trajectory bundles that captures the local dynamics of the system at any vertex. By solving a shortest-path problem on this graph, we find maximally dynamically feasible iterates that satisfy the system's dynamics in the limit and any constraints such as collision avoidance or additional safety or specification constraints by construction of the underlying graph. As a result, GTB can handle highly nonlinear, unstable, and even black-box dynamics with complex collision and specification constraints, making it a powerful tool for motion planning of complex systems.
+summary: ''
+link: https://arxiv.org/pdf/2610.32365
+links_alt:
+audit_status: raw

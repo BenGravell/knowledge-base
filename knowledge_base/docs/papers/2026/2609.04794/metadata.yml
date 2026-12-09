@@ -1,0 +1,18 @@
+title: >
+  Policy Iteration for Domain Randomized Linear Quadratic Systems
+algorithm:
+authors:
+  - Abbas Pasdar
+  - Farnaz Adib Yaghmaie
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2609.04794"
+tags:
+abstract: >
+  In this work, we study policy optimization under domain randomization for linear quadratic control, focusing on learning a single state-feedback controller that minimizes the average cost across systems with uncertain dynamics. We propose a policy iteration algorithm with a step-size rule that preserves stability across all sampled systems at each iteration. We show that the method yields monotonic improvement of the sample-average objective and that a stabilizing step size always exists. Under standard smoothness assumptions, the iterates converge subsequentially to stationary points, and under a gradient-dominance condition, we obtain a global linear convergence rate.
+summary: ''
+link: https://arxiv.org/pdf/2609.04794
+links_alt:
+audit_status: raw

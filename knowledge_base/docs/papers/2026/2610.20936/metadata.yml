@@ -1,0 +1,27 @@
+title: >
+  LEAP: Gradient Flow Augmented Lagrangian Trajectory Optimization for Contact Constrained Robots
+algorithm:
+authors:
+  - Cesar E. Ramos Chuquiure
+  - Ryan Tsai
+  - Yutong Zhou
+  - Zihang Huang
+  - Vansh Thakur
+  - Akshunn Trivedi
+  - Zachary Lin
+  - Pearl Lin
+  - Ruikai Yang
+  - Challen Enninful Adu
+  - Ram Vasudevan
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2610.20936"
+tags:
+abstract: >
+  Generating dynamically feasible motions for legged and manipulating robots requires solving a large, nonlinear, non-convex optimal control problem (OCP) in which contact wrenches must satisfy friction-cone constraints throughout the motion, not only at isolated instants. Existing solvers are sensitive to the initial guess and scale poorly with the number of joints. This paper introduces LEAP, which transcribes the OCP with pseudospectral collocation and, instead of a Newton or SQP solve, integrates a primal - dual gradient flow of a Powell-Hestenes-Rockafellar augmented Lagrangian to compute a solution. Because the flow is stiff, this paper designs a linearly implicit integrator with a Gauss-Newton metric, momentum, and a merit-based step controller that keeps the augmented Lagrangian monotone. Across locomotion benchmarks on five robot platforms, from planar hoppers to 32-joint humanoids, LEAP is the only method to solve every tested problem, achieves substantial speedups over Crocoddyl and Aligator on several benchmarks, and reaches trackable references at smaller compute budgets. The resulting trajectories are validated by tracking them in a high-fidelity simulator and on hardware. We will make the code public upon final acceptance of this paper.
+summary: ''
+link: https://arxiv.org/pdf/2610.20936
+links_alt:
+audit_status: raw

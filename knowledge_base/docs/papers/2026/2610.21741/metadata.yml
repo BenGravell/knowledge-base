@@ -1,0 +1,24 @@
+title: >
+  Comfortably Stuck: Evaluation Pitfalls in Bench2Drive's Closed-Loop Protocol
+algorithm:
+authors:
+  - Emad Aghajanzadeh
+  - Thomas Schwarzfischer
+  - Moritz Thoma
+  - Nael Fasfous
+  - Manoj Rohit Vemparala
+  - Pierpaolo Mori
+  - Daniel Mueller-Gritschneder
+  - Ulf Schlichtmann
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2610.21741"
+tags:
+abstract: >
+  Closed-loop evaluation is widely regarded as a more faithful way to assess end-to-end (E2E) driving models than open-loop evaluation, and Bench2Drive, built on the CARLA simulator, has become the dominant benchmark for it. We show that its evaluation protocol itself contains pitfalls that can misrepresent the models scored on it. Bench2Drive's comfort metric, adapted from nuPlan, has several implementation errors and a segmentation scheme that rewards standing still, so it mostly measures how long a vehicle stays stationary, correlating with stationary time at r = 0.97 across eight models. We propose a corrected, distance-based metric that cuts that correlation to r = 0.06. Under it, the strong driving-score/comfort tradeoff the original metric reports is no longer detectable once models are compared at matched driving speed, which suggests that comfort trades against how fast a model drives rather than against how well it drives. We also uncover two pitfalls in how the harness supplies navigation signals: the default controller can replace a model's own steering with an angle toward the route target point, and the target point supplied at evaluation time can differ substantially from what a model saw in training. We demonstrate both on UniAD and VAD, where their effects differ sharply, and argue that future closed-loop evaluations should check for them. We will release all fixes as standalone code, so corrected comfort scores can be obtained from logged trajectories without re-running closed-loop simulation.
+summary: ''
+link: https://arxiv.org/pdf/2610.21741
+links_alt:
+audit_status: raw

@@ -1,0 +1,27 @@
+title: >
+  GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving
+algorithm:
+authors:
+  - Rui Song
+  - Yuhan Zhou
+  - Tianhui Cai
+  - Yuxiao Chen
+  - Maximilian Igl
+  - George Wilfert
+  - Yun Zhang
+  - Wenhao Ding
+  - Boris Ivanovic
+  - Marco Pavone
+  - Jiaqi Ma
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2612.05215"
+tags:
+abstract: >
+  Recent work has explored accurate future prediction to improve end-to-end autonomous driving by anticipating scene evolution and potential risks. However, perfect future prediction is neither realistic nor necessary for effective planning. Instead, an effective planner should remain robust to inevitable prediction errors. To address this challenge, we propose GaussPilot, a Gaussian-based planning framework that leverages imperfect future predictions through three key components: (i) a Gaussian Scene Forecaster predicts future spatial attributes and latent features, providing structured future information without requiring explicit scene reconstruction; (ii) a Predictive Trajectory Generator generates candidate trajectories by leveraging both observed and predicted Gaussian representations, enabling planning to anticipate future scene evolution; and (iii) a Latent Simulator Proxy evaluates these trajectories through spatiotemporal Gaussian attention, learns planning utility from simulator supervision, and guides trajectory generation through differentiable optimization. By querying Gaussian features, GaussPilot enables future-aware planning without requiring accurate future scene reconstruction. Our experiments show that GaussPilot achieves top-ranking performance on both open-loop (NAVSIM v1 and v2) and closed-loop (NavSafe-infinity) benchmarks, while demonstrating robust planning under increasingly severe future prediction errors.
+summary: ''
+link: https://arxiv.org/pdf/2612.05215
+links_alt:
+audit_status: raw

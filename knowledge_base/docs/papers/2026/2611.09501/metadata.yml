@@ -1,0 +1,24 @@
+title: >
+  e-means: Outperforming k-means (in One-tenth the Epochs)
+algorithm:
+authors:
+  - Swann Bessa
+  - Pierre-Emmanuel Mazare
+  - Gergely Szilvasy
+  - Loic Cabannes
+  - Hugo Touvron
+  - David Picard
+  - Matthijs Douze
+  - Herve Jegou
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2611.09501"
+tags:
+abstract: >
+  Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving average optimization procedure for k-means with mini-batch updates, powered by modern deep learning machinery and new insights. We also establish scaling laws on how decay rate and batch size impact final performance. This gives us a formulaic rule to fix them for multiple problem sizes and embedding datasets, without the need for any hyperparameter sweep. The resulting clustering algorithm, coined e-means, is much faster than Lloyd k-means and converges to lower losses, frequently even beating k-means++. On a wide array of embeddings datasets, it beats the loss of Lloyd k-means at 25 epochs in 0.7 to 1.6 epochs, which translates to 12-102x GPU wall-clock speedups compared to state-of-the-art k-means implementations. As an example, e-means partitions DINO10B, a dataset of 10 billion DINO embeddings, into 16 million clusters in only 1.5 epochs with approximate assignment, reaching a loss below Lloyd's at 25 epochs.
+summary: ''
+link: https://arxiv.org/pdf/2611.09501
+links_alt:
+audit_status: raw

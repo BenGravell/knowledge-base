@@ -1,0 +1,23 @@
+title: >
+  Dash2Sim: Driving Simulation from in-the-wild Dashcam Videos in Work Zones
+algorithm:
+authors:
+  - Anurag Ghosh
+  - Francesco Pittaluga
+  - Khiem Vuong
+  - Angela Chen
+  - Juan Alvarez-Padilla
+  - Manmohan Chandraker
+  - Srinivasa Narasimhan
+year: 2026
+source:
+type: Preprint
+doi:
+arxiv_id: "2606.07366"
+tags:
+abstract: >
+  Self-driving simulations rely on fleet data collected in a few cities or on hand-crafted synthetic scenes. Dashcam videos cover a far broader range of locations and situations, including long-tailed scenarios such as work zones. Dash2Sim constructs metric, geo-referenced 4D logs from monocular dashcam videos, pairing observations with trajectories, depth, and tracked objects. We introduce ROADWork4D, a benchmark for autonomous driving in work zones across 17 US cities, built by augmenting ROADWork dashcam videos with recovered 4D logs. ROADWork4D provides 4,244 scenes for end-to-end planning and 2,201 scenes for privileged closed-loop planning, supporting both training and evaluation. On closed-loop planning, rule-based and hybrid planners outperform learned planners, while temporary work-zone channels remain challenging across planner families. For end-to-end planning, fine-tuning addresses the primary work-zone challenge of lateral placement, reducing lateral trajectory error by 65%. Recovered depth improves novel-view synthesis, including a 19% reduction in CLIP-FID, providing supervision for sensor simulation.
+summary: ''
+link: https://arxiv.org/pdf/2606.07366
+links_alt:
+audit_status: raw
