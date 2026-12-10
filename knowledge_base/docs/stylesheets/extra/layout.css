@@ -201,6 +201,21 @@ body:has(#semantic-search-app) .md-header__button[for="__toc"] {
   }
 }
 
+@media screen and (max-width: 27em) {
+  .kb-header-nav__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .kb-header-nav__external {
+    display: none;
+  }
+}
+
 .md-grid {
   max-width: none;
   padding-inline: var(--kb-page-gutter);

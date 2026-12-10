@@ -4,16 +4,16 @@
     <ul class="kb-header-nav">
       {% for item in nav.items %}
         <li{% if item.title | lower == 'portfolio' %} class="kb-header-nav__portfolio"{% endif %}>
-          <a href="{{ item.url | url }}" class="kb-header-nav__link"{% if item.active %} aria-current="page"{% endif %}>
+          <a href="{{ item.url | url }}" class="kb-header-nav__link" title="{{ item.title }}"{% if item.active %} aria-current="page"{% endif %}>
             {% set icon = config.extra.nav_icons[item.title | lower] %}
             {% if icon %}
               <span class="kb-header-nav__icon" aria-hidden="true">
                 {% include ".icons/" ~ icon ~ ".svg" %}
               </span>
             {% endif %}
-            <span>{{ item.title }}</span>
+            <span class="kb-header-nav__label">{{ item.title }}</span>
             {% if item.title | lower == 'portfolio' %}
-              <span class="kb-header-nav__icon" aria-hidden="true">
+              <span class="kb-header-nav__icon kb-header-nav__external" aria-hidden="true">
                 {% include ".icons/lucide/external-link.svg" %}
               </span>
             {% endif %}
