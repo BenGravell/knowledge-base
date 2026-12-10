@@ -202,6 +202,12 @@ body:has(#semantic-search-app) .md-header__button[for="__toc"] {
 }
 
 @media screen and (max-width: 27em) {
+  .kb-header-nav__link {
+    width: 2.2rem;
+    height: 2.2rem;
+    padding: 0;
+  }
+
   .kb-header-nav__label {
     position: absolute;
     width: 1px;
