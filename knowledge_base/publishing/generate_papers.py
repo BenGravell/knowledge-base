@@ -16,6 +16,7 @@ from knowledge_base.publishing.generated_files import open_generated, set_edit_p
 from knowledge_base.publishing.site_links import (
     paper_site_links,
     paper_site_source_url,
+    site_icon_svg,
     site_link_data,
     source_relative_url,
 )
@@ -610,7 +611,18 @@ def publish_paper_pages(
 
 
 def publish_paper_assets(paper_records: list[dict[str, Any]]) -> None:
+    search_icons = {
+        "search": site_icon_svg("lucide/search"),
+        "settings": site_icon_svg("lucide/settings"),
+        "metadata": site_icon_svg("lucide/database"),
+        "semantic": site_icon_svg("lucide/sparkles"),
+        "abstract": site_icon_svg("lucide/align-left"),
+        "tags": site_icon_svg("lucide/tag"),
+    }
     search_data = build_tag_search_data(paper_records)
+    search_data["icons"] = search_icons
+    home_search_data = build_home_search_data(paper_records)
+    home_search_data["icons"] = search_icons
     with open_generated(SITE_LINK_DATA.published_path, "w") as out:
         out.write(
             SITE_LINK_DATA.js_assignment(
@@ -624,7 +636,7 @@ def publish_paper_assets(paper_records: list[dict[str, Any]]) -> None:
             out.write(asset.js_assignment(search_data, separators=(",", ":")))
 
     with open_generated(HOME_SEARCH_DATA.published_path, "w") as out:
-        out.write(HOME_SEARCH_DATA.js_assignment(build_home_search_data(paper_records), separators=(",", ":")))
+        out.write(HOME_SEARCH_DATA.js_assignment(home_search_data, separators=(",", ":")))
 
 
 def main(*, include_pages: bool = True) -> None:

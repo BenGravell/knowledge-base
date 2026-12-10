@@ -62,13 +62,7 @@
     },
   };
   const filterFields = ['tag', 'author', 'year', 'source', 'type'];
-  const icons = {
-    search: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m21 21-4.35-4.35"></path><circle cx="10.5" cy="10.5" r="6.5"></circle></svg>',
-    metadata: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="7" ry="3"></ellipse><path d="M5 5v6c0 1.66 3.13 3 7 3s7-1.34 7-3V5"></path><path d="M5 11v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"></path></svg>',
-    semantic: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"></path><path d="M5 14l.7 1.8L7.5 16.5l-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z"></path></svg>',
-    abstract: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h10"></path></svg>',
-    tags: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L3 13V3h10l7.59 7.59a2 2 0 0 1 0 2.82z"></path><path d="M7 7h.01"></path></svg>',
-  };
+  const icons = data.icons;
 
   const papers = Object.values(data.papers).map(paper => {
     const authors = Array.isArray(paper.authors) ? paper.authors : [];
@@ -117,23 +111,23 @@
   app.innerHTML =
     `<section id="unified-search-settings" class="tag-search-settings unified-search-settings${settingsOpenByDefault ? '' : ' is-collapsed'}" aria-label="Search settings">` +
       '<div class="tag-search-settings-header unified-search-settings-header kb-app-header">' +
-        '<span class="kb-app-header-title">Search</span>' +
         '<form id="unified-search-form" class="tag-search-form unified-search-form unified-search-header-form" role="search">' +
           '<div class="tag-search-input-row unified-search-input-row">' +
             '<input id="unified-search-input" type="search" autocomplete="off" aria-label="Search papers, authors, tags, sources, or concepts" placeholder="Search papers">' +
-            `<button class="unified-search-submit" type="submit" aria-label="Search">${icons.search}</button>` +
+            `<button class="unified-search-submit" type="submit" aria-label="Search"><span aria-hidden="true">${icons.search}</span></button>` +
           '</div>' +
         '</form>' +
         `<div class="kb-mode-switch" aria-label="Search mode" data-active-mode="${escAttr(state.mode)}">` +
           Object.entries(modeLabels).map(([mode, label]) => (
             `<button type="button" data-search-mode="${escAttr(mode)}">` +
-              `<span class="kb-mode-switch-icon">${icons[mode] || ''}</span>` +
+              `<span class="kb-mode-switch-icon" aria-hidden="true">${icons[mode]}</span>` +
               `<span>${esc(label)}</span>` +
             '</button>'
           )).join('') +
         '</div>' +
-        `<button id="unified-search-settings-toggle" class="kb-app-header-action" type="button" aria-expanded="${settingsOpenByDefault ? 'true' : 'false'}" aria-controls="unified-search-settings-body">` +
-          `<span id="unified-search-settings-state">${settingsOpenByDefault ? 'Hide Settings' : 'Show Settings'}</span>` +
+        `<button id="unified-search-settings-toggle" class="kb-app-header-action" type="button" aria-labelledby="unified-search-settings-state" aria-expanded="${settingsOpenByDefault ? 'true' : 'false'}" aria-controls="unified-search-settings-body">` +
+          `<span class="unified-search-settings-icon" aria-hidden="true">${icons.settings}</span>` +
+          `<span id="unified-search-settings-state" hidden>${settingsOpenByDefault ? 'Hide Settings' : 'Show Settings'}</span>` +
         '</button>' +
       '</div>' +
       '<div id="unified-search-settings-body" class="tag-search-settings-body unified-search-settings-body">' +
@@ -423,7 +417,6 @@
       ? `<small class="unified-search-limit-note">${hidden} more not displayed</small>`
       : '';
     count.innerHTML = `<strong>${esc(String(value))}</strong><span>${esc(label)}</span>${limitNote}`;
-    panel.classList.toggle('has-hidden-results', hidden > 0);
   }
 
   function metadataRows() {
@@ -544,7 +537,7 @@
     return (
       `<button class="paper-similar-card__toggle paper-similar-card__toggle--${escAttr(item.kind)}" type="button" ` +
         `data-result-toggle="${escAttr(item.kind)}" aria-expanded="false" aria-label="Show ${escAttr(item.label)}" title="${escAttr(item.label)}">` +
-        `<span class="paper-similar-card__expander-icon">${item.icon}</span>` +
+        `<span class="paper-similar-card__expander-icon" aria-hidden="true">${item.icon}</span>` +
       '</button>'
     );
   }
