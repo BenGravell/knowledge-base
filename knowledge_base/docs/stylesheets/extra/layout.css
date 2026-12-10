@@ -138,12 +138,17 @@ body:has(#semantic-search-app) .md-header__button[for="__toc"] {
 
 .kb-header-nav {
   display: flex;
+  flex: 1;
   align-items: center;
   gap: 0.25rem;
   margin: 0;
   margin-inline-end: auto;
   padding: 0;
   list-style: none;
+}
+
+.kb-header-nav__portfolio {
+  margin-inline-start: auto;
 }
 
 .kb-header-nav__link {
@@ -186,10 +191,6 @@ body:has(#semantic-search-app) .md-header__button[for="__toc"] {
 }
 
 @media screen and (max-width: 44.984375em) {
-  .kb-header-nav__icon {
-    display: none;
-  }
-
   .kb-header-nav {
     gap: 0;
   }
